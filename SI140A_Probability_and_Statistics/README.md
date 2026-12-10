@@ -1,20 +1,20 @@
 # SI140A · Probability and Statistics for EECS
 
-ShanghaiTech · 2026 Fall · 文鼎柱 / 吴幼龙
+ShanghaiTech · 2026 Fall · Wen Dingzhu / Wu Youlong
 
 ## Files
 
 | File | Pages | What it is |
 |---|---|---|
-| [`SI140A_Probability_and_Statistics_Final_Review.pdf`](SI140A_Probability_and_Statistics_Final_Review.pdf) | 140 | 期末复习讲义（中文讲解 + 英文考场解答 + 2023 真题全解 + 模拟卷 + 公式卡 + B 站视频对照） |
-| [`SI140A_Formula_Sheet_A4_Double_Sided.pdf`](SI140A_Formula_Sheet_A4_Double_Sided.pdf) | 2 | A4 双面公式纸，纯黑白，可直接打印 |
-| [`src/`](src) | — | Typst 源文件（`main.typ` + `ch0–ch10.typ` + `template.typ` + `fig/`） |
+| [`SI140A_Probability_and_Statistics_Final_Review.pdf`](SI140A_Probability_and_Statistics_Final_Review.pdf) | 140 | Full review pack: Chinese explanations, exam-ready English solutions, the 2023 final solved in full, a mock final, a formula card and a Bilibili video map |
+| [`SI140A_Formula_Sheet_A4_Double_Sided.pdf`](SI140A_Formula_Sheet_A4_Double_Sided.pdf) | 2 | Two-sided A4 formula sheet, pure black and white, print-ready |
+| [`src/`](src) | — | Typst sources (`main.typ`, `ch0–ch10.typ`, `template.typ`, `fig/`) |
 
 ## Exam format (as of 2026 Fall)
 
-- 纸质闭卷，180 分钟，9 道大题，满分 100；
-- 全英文命题，解答也用英文写；
-- 卷末只附 Bayes 公式表与全概率公式表，常见分布的 PMF/PDF/均值/方差**不提供**。
+- Closed book, on paper: 180 minutes, nine problems, 100 points.
+- Questions are in English and so are the answers you hand in.
+- The paper only prints the Bayes / total-probability formulas — **no table** of PMFs, PDFs, means or variances for the standard distributions.
 
 ## Rebuild
 
