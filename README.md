@@ -88,4 +88,4 @@ typst compile cheatsheet.typ ../SI140A_Formula_Sheet_A4_Double_Sided.pdf
 
 ## License
 
-文字与插图采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)：可自由转载、改编，需署名、非商用、并以相同方式共享。原始课程材料不在授权范围内。
+文字与插图采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（Copyright © 2026 hanktwe21）：可自由转载、改编，需署名、非商用、并以相同方式共享。原始课程材料（课件、作业、真题）版权归授课教师与上海科技大学所有，不在本授权范围内。
