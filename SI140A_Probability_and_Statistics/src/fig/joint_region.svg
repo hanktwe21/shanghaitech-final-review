@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" width="620" height="400">
+  <rect width="620" height="400" fill="#ffffff"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222">
+    <!-- axes -->
+    <line x1="70" y1="340" x2="540" y2="340" stroke="#333333" stroke-width="1.4"/>
+    <line x1="70" y1="340" x2="70" y2="40" stroke="#333333" stroke-width="1.4"/>
+    <text x="546" y="345" font-size="13">x</text>
+    <text x="56" y="36" font-size="13">y</text>
+    <text x="62" y="360" font-size="12">0</text>
+    <text x="420" y="360" font-size="12">1</text>
+    <text x="52" y="48" font-size="12">1</text>
+    <!-- unit square outline -->
+    <rect x="70" y="40" width="350" height="300" fill="none" stroke="#B9C4CE" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <!-- shaded region y < x -->
+    <polygon points="70,340 420,340 420,40" fill="#FBE7D8" stroke="none"/>
+    <!-- diagonal y=x -->
+    <line x1="70" y1="340" x2="420" y2="40" stroke="#C0392B" stroke-width="1.8"/>
+    <text x="330" y="150" font-size="13" fill="#C0392B">y = x</text>
+    <!-- vertical slice -->
+    <line x1="300" y1="340" x2="300" y2="192" stroke="#1F6FB2" stroke-width="1.6" stroke-dasharray="5 3"/>
+    <text x="306" y="180" font-size="12" fill="#1F6FB2">固定 x：y 从 0 到 x</text>
+    <!-- labels -->
+    <text x="150" y="250" font-size="14" fill="#8A4B22">区域 D：0 &lt; y &lt; x &lt; 1</text>
+  </g>
+</svg>

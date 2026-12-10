@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="145" viewBox="27 16 270 145">
+<rect x="27" y="16" width="270" height="145" fill="#FFFFFF"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1B1B1B" stroke-width="1.6">
+<circle cx="56" cy="78" r="19" fill="none" stroke="#1B1B1B" stroke-width="1.6"/>
+<text x="42.25" y="82.2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">start</tspan></text>
+<circle cx="162" cy="78" r="19" fill="none" stroke="#1B1B1B" stroke-width="1.6"/>
+<text x="157.92" y="82.2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12">H</tspan></text>
+<circle cx="268" cy="78" r="19" fill="none" stroke="#1B1B1B" stroke-width="1.6"/>
+<text x="259.84" y="82.2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12">HH</tspan></text>
+<line x1="75" y1="78" x2="137.88" y2="78" stroke="#1B1B1B" stroke-width="1.6"/>
+<polygon points="143,78 136.6,80.82 136.6,75.18" fill="#1B1B1B" stroke="none"/>
+<text x="105.84" y="71" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11.5">p</tspan></text>
+<line x1="181" y1="78" x2="243.88" y2="78" stroke="#1B1B1B" stroke-width="1.6"/>
+<polygon points="249,78 242.6,80.82 242.6,75.18" fill="#1B1B1B" stroke="none"/>
+<text x="211.84" y="71" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11.5">p</tspan></text>
+<path d="M 47 62 C 42 29, 70 29, 65 62"/>
+<polygon points="65,62 64.82,56.1 69.23,57.88" fill="#1B1B1B" stroke="none"/>
+<text x="53.11" y="53" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">q</tspan></text>
+<path d="M 259 62 C 254 29, 282 29, 277 62"/>
+<polygon points="277,62 276.82,56.1 281.23,57.88" fill="#1B1B1B" stroke="none"/>
+<text x="265.08" y="53" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">1</tspan></text>
+<path d="M 153 92 C 150 127, 68 127, 65 92"/>
+<polygon points="65,92 68.93,96.4 64.41,97.87" fill="#1B1B1B" stroke="none"/>
+<rect x="103" y="117" width="12" height="11" fill="#FFFFFF" stroke="none"/>
+<text x="105.97" y="127" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">q</tspan></text>
+<text x="94.02" y="147" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">q = 1 - p</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="313" height="142" viewBox="29 -2 313 142">
+<rect x="29" y="-2" width="313" height="142" fill="#FFFFFF"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1B1B1B" stroke-width="1.6">
+<text x="116.95" y="20" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">with replacement</tspan></text>
+<text x="221.87" y="20" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">without replacement</tspan></text>
+<line x1="104" y1="34" x2="332" y2="34" stroke="#999999" stroke-width="0.9"/>
+<line x1="104" y1="82" x2="332" y2="82" stroke="#999999" stroke-width="0.9"/>
+<line x1="104" y1="130" x2="332" y2="130" stroke="#999999" stroke-width="0.9"/>
+<line x1="104" y1="34" x2="104" y2="130" stroke="#999999" stroke-width="0.9"/>
+<line x1="218" y1="34" x2="218" y2="130" stroke="#999999" stroke-width="0.9"/>
+<line x1="332" y1="34" x2="332" y2="130" stroke="#999999" stroke-width="0.9"/>
+<text x="51.72" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11.5">ordered</tspan></text>
+<text x="39.07" y="110" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11.5">unordered</tspan></text>
+<text x="154.85" y="63" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="13">n</tspan><tspan dy="-4.2" font-size="9.36">k</tspan></text>
+<text x="247.25" y="63" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="13">n!/(n-k)!</tspan></text>
+<text x="128.59" y="111" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="13">C(n+k-1, k)</tspan></text>
+<text x="254.72" y="111" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="13">C(n, k)</tspan></text>
+</g>
+</svg>

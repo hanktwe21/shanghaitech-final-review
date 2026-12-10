@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="152" viewBox="8 8 336 152">
+<rect x="8" y="8" width="336" height="152" fill="#FFFFFF"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1B1B1B" stroke-width="1.6">
+<rect x="18" y="18" width="148" height="92" rx="0" fill="none" stroke="#1B1B1B" stroke-width="1.6"/>
+<circle cx="62" cy="64" r="26" fill="none" stroke="#1B1B1B" stroke-width="1.6"/>
+<circle cx="122" cy="64" r="26" fill="none" stroke="#1B1B1B" stroke-width="1.6"/>
+<text x="57.75" y="69" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12.5">A</tspan></text>
+<text x="117.75" y="69" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12.5">B</tspan></text>
+<text x="38.71" y="128" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">P(A ∪ B) = P(A) + P(B)</tspan></text>
+<text x="70.79" y="146" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">A ∩ B = ∅</tspan></text>
+<rect x="186" y="18" width="148" height="92" rx="0" fill="none" stroke="#1B1B1B" stroke-width="1.6"/>
+<circle cx="238" cy="64" r="26" fill="#C7D0D9" stroke="#1B1B1B" stroke-width="1.6"/>
+<circle cx="282" cy="64" r="26" fill="#C7D0D9" stroke="#1B1B1B" stroke-width="1.6"/>
+<path d="M 260 50.1436 A 26 26 0 0 1 260 77.8564 A 26 26 0 0 1 260 50.1436 Z" fill="#BBBBBB" stroke="none"/>
+<text x="221.75" y="69" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12.5">A</tspan></text>
+<text x="289.75" y="69" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12.5">B</tspan></text>
+<text x="211.86" y="128" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">P(A ∩ B) = P(A)P(B)</tspan></text>
+<text x="188.89" y="146" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#999999" font-weight="normal" stroke="none"><tspan dy="0" font-size="9.5">overlap, but product rule holds</tspan></text>
+</g>
+</svg>

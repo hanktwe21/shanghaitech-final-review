@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="133" viewBox="9 -27 282 133">
+<rect x="9" y="-27" width="282" height="133" fill="#FFFFFF"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1B1B1B" stroke-width="1.6">
+<line x1="44" y1="76" x2="264.88" y2="76" stroke="#1B1B1B" stroke-width="1.6"/>
+<polygon points="270,76 263.6,78.82 263.6,73.18" fill="#1B1B1B" stroke="none"/>
+<line x1="44" y1="76" x2="44" y2="-3.88" stroke="#1B1B1B" stroke-width="1.6"/>
+<polygon points="44,-9 46.82,-2.6 41.18,-2.6" fill="#1B1B1B" stroke="none"/>
+<text x="274" y="82" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12.5">n</tspan></text>
+<line x1="44" y1="76" x2="44" y2="80" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="40.94" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">0</tspan></text>
+<line x1="84" y1="76" x2="84" y2="80" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="77.88" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">10</tspan></text>
+<line x1="124" y1="76" x2="124" y2="80" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="117.88" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">20</tspan></text>
+<line x1="164" y1="76" x2="164" y2="80" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="157.88" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">30</tspan></text>
+<line x1="204" y1="76" x2="204" y2="80" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="197.88" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">40</tspan></text>
+<line x1="244" y1="76" x2="244" y2="80" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="237.88" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">50</tspan></text>
+<line x1="44" y1="46.77" x2="40" y2="46.77" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="19.65" y="50.77" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">100</tspan></text>
+<line x1="44" y1="17.54" x2="40" y2="17.54" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="19.65" y="21.54" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">200</tspan></text>
+<polyline points="48,75.71 48.98,75.64 49.96,75.56 50.94,75.24 51.92,75.13 52.9,75.02 53.88,74.92 54.86,74.55 55.84,74.41 56.82,74.28 57.8,74.15 58.78,73.75 59.76,73.6 60.74,73.45 61.72,73.3 62.7,72.88 63.68,72.72 64.66,72.55 65.64,72.39 66.62,71.95 67.6,71.77 68.58,71.6 69.56,71.42 70.54,70.97 71.52,70.79 72.5,70.6 73.48,70.41 74.46,69.95 75.44,69.76 76.42,69.56 77.4,69.37 78.38,68.89 79.36,68.69 80.34,68.49 81.32,68.28 82.3,67.8 83.28,67.59 84.26,67.38 85.24,67.17 86.22,66.68 87.2,66.47 88.18,66.25 89.16,66.03 90.14,65.54 91.12,65.31 92.1,65.09 93.08,64.87 94.06,64.37 95.04,64.14 96.02,63.91 97,63.68 97.98,63.46 98.96,62.94 99.94,62.71 100.92,62.48 101.9,62.24 102.88,61.72 103.86,61.48 104.84,61.25 105.82,61.01 106.8,60.49 107.78,60.24 108.76,60 109.74,59.76 110.72,59.23 111.7,58.98 112.68,58.74 113.66,58.49 114.64,57.96 115.62,57.71 116.6,57.46 117.58,57.21 118.56,56.67 119.54,56.42 120.52,56.16 121.5,55.91 122.48,55.37 123.46,55.11 124.44,54.85 125.42,54.59 126.4,54.05 127.38,53.79 128.36,53.53 129.34,53.27 130.32,52.72 131.3,52.45 132.28,52.19 133.26,51.93 134.24,51.37 135.22,51.11 136.2,50.84 137.18,50.57 138.16,50.02 139.14,49.75 140.12,49.48 141.1,49.21 142.08,48.65 143.06,48.38 144.04,48.1 145.02,47.83 146,47.27 146.98,46.99 147.96,46.72 148.94,46.44 149.92,46.17 150.9,45.6 151.88,45.32 152.86,45.04 153.84,44.76 154.82,44.2 155.8,43.92 156.78,43.63 157.76,43.35 158.74,42.78 159.72,42.5 160.7,42.21 161.68,41.93 162.66,41.36 163.64,41.07 164.62,40.79 165.6,40.5 166.58,39.92 167.56,39.64 168.54,39.35 169.52,39.06 170.5,38.48 171.48,38.19 172.46,37.9 173.44,37.61 174.42,37.03 175.4,36.74 176.38,36.45 177.36,36.15 178.34,35.57 179.32,35.28 180.3,34.98 181.28,34.69 182.26,34.1 183.24,33.81 184.22,33.51 185.2,33.21 186.18,32.63 187.16,32.33 188.14,32.03 189.12,31.73 190.1,31.14 191.08,30.84 192.06,30.54 193.04,30.24 194.02,29.65 195,29.35 195.98,29.04 196.96,28.74 197.94,28.44 198.92,27.85 199.9,27.54 200.88,27.24 201.86,26.93 202.84,26.34 203.82,26.03 204.8,25.72 205.78,25.42 206.76,24.82 207.74,24.51 208.72,24.2 209.7,23.9 210.68,23.3 211.66,22.99 212.64,22.68 213.62,22.37 214.6,21.77 215.58,21.46 216.56,21.15 217.54,20.83 218.52,20.23 219.5,19.92 220.48,19.61 221.46,19.29 222.44,18.69 223.42,18.38 224.4,18.06 225.38,17.75 226.36,17.14 227.34,16.83 228.32,16.51 229.3,16.19 230.28,15.59 231.26,15.27 232.24,14.95 233.22,14.63 234.2,14.03 235.18,13.71 236.16,13.39 237.14,13.07 238.12,12.46 239.1,12.14 240.08,11.82 241.06,11.5 242.04,10.89 243.02,10.56 244,10.24" fill="none" stroke="#1B1B1B" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="64" cy="72.66" r="3" fill="#1B1B1B" stroke="none"/>
+<circle cx="84" cy="67.44" r="3" fill="#1B1B1B" stroke="none"/>
+<circle cx="124" cy="54.97" r="3" fill="#1B1B1B" stroke="none"/>
+<circle cx="244" cy="10.24" r="3" fill="#1B1B1B" stroke="none"/>
+<text x="55.2" y="9.35" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">n=5:   11.4</tspan></text>
+<text x="55.2" y="24.35" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">n=10:  29.3</tspan></text>
+<text x="55.2" y="39.35" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">n=20:  72.0</tspan></text>
+<text x="55.2" y="54.35" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">n=50: 225.0</tspan></text>
+<text x="49" y="-4" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12.5">E[T</tspan><tspan dy="3.2" font-size="9">n</tspan><tspan dy="-3.2" font-size="12.5">]</tspan></text>
+</g>
+</svg>

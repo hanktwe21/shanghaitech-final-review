@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="367" height="166" viewBox="2 -24 367 166">
+<rect x="2" y="-24" width="367" height="166" fill="#FFFFFF"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#1B1B1B" stroke-width="1.6">
+<line x1="34" y1="88" x2="176.88" y2="88" stroke="#1B1B1B" stroke-width="1.6"/>
+<polygon points="182,88 175.6,90.82 175.6,85.18" fill="#1B1B1B" stroke="none"/>
+<line x1="34" y1="88" x2="34" y2="20.12" stroke="#1B1B1B" stroke-width="1.6"/>
+<polygon points="34,15 36.82,21.4 31.18,21.4" fill="#1B1B1B" stroke="none"/>
+<text x="186" y="94" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12.5">k</tspan></text>
+<line x1="43.52" y1="88" x2="43.52" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="40.74" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">0</tspan></text>
+<line x1="67.31" y1="88" x2="67.31" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="64.53" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">2</tspan></text>
+<line x1="91.1" y1="88" x2="91.1" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="88.32" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">4</tspan></text>
+<line x1="114.9" y1="88" x2="114.9" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="112.12" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">6</tspan></text>
+<line x1="138.69" y1="88" x2="138.69" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="135.91" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">8</tspan></text>
+<line x1="162.48" y1="88" x2="162.48" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="156.92" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">10</tspan></text>
+<line x1="34" y1="66.67" x2="30" y2="66.67" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="12.69" y="70.67" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">0.1</tspan></text>
+<line x1="34" y1="45.33" x2="30" y2="45.33" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="12.69" y="49.33" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">0.2</tspan></text>
+<rect x="39.59" y="86.71" width="7.85" height="1.29" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="51.49" y="79.4" width="7.85" height="8.6" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="63.38" y="62.2" width="7.85" height="25.8" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="75.28" y="42.14" width="7.85" height="45.86" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="87.18" y="34.49" width="7.85" height="53.51" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="99.07" y="45.19" width="7.85" height="42.81" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="110.97" y="64.22" width="7.85" height="23.78" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="122.87" y="78.94" width="7.85" height="9.06" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="134.76" y="85.74" width="7.85" height="2.26" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="146.66" y="87.66" width="7.85" height="0.34" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="158.56" y="87.98" width="7.85" height="0.02" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<line x1="91.1" y1="86" x2="91.1" y2="34.67" stroke="#1B1B1B" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="34" y="-2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11.5">(a) with replacement</tspan></text>
+<text x="34" y="14" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">Bin(10, 0.4)</tspan></text>
+<line x1="200" y1="88" x2="342.88" y2="88" stroke="#1B1B1B" stroke-width="1.6"/>
+<polygon points="348,88 341.6,90.82 341.6,85.18" fill="#1B1B1B" stroke="none"/>
+<line x1="200" y1="88" x2="200" y2="20.12" stroke="#1B1B1B" stroke-width="1.6"/>
+<polygon points="200,15 202.82,21.4 197.18,21.4" fill="#1B1B1B" stroke="none"/>
+<text x="352" y="94" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="12.5">k</tspan></text>
+<line x1="209.52" y1="88" x2="209.52" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="206.74" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">0</tspan></text>
+<line x1="233.31" y1="88" x2="233.31" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="230.53" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">2</tspan></text>
+<line x1="257.1" y1="88" x2="257.1" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="254.32" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">4</tspan></text>
+<line x1="280.9" y1="88" x2="280.9" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="278.12" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">6</tspan></text>
+<line x1="304.69" y1="88" x2="304.69" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="301.91" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">8</tspan></text>
+<line x1="328.48" y1="88" x2="328.48" y2="92" stroke="#1B1B1B" stroke-width="1.3"/>
+<text x="322.92" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10">10</tspan></text>
+<rect x="205.59" y="87.07" width="7.85" height="0.93" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="217.49" y="80.71" width="7.85" height="7.29" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="229.38" y="63.4" width="7.85" height="24.6" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="241.28" y="40.97" width="7.85" height="47.03" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="253.18" y="31.61" width="7.85" height="56.39" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="265.07" y="43.71" width="7.85" height="44.29" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="276.97" y="64.93" width="7.85" height="23.07" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="288.87" y="80.14" width="7.85" height="7.86" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="300.76" y="86.32" width="7.85" height="1.68" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="312.66" y="87.8" width="7.85" height="0.2" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<rect x="324.56" y="87.99" width="7.85" height="0.01" rx="0" fill="#1B1B1B" stroke="#1B1B1B" stroke-width="1.1"/>
+<line x1="257.1" y1="86" x2="257.1" y2="34.67" stroke="#1B1B1B" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="200" y="-2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11.5">(b) without replacement</tspan></text>
+<text x="200" y="14" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="11">HGeom(40, 60, 10)</tspan></text>
+<text x="12.46" y="128" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B1B1B" font-weight="normal" stroke="none"><tspan dy="0" font-size="10.5">both: E[X] = 4, but different spread</tspan></text>
+</g>
+</svg>

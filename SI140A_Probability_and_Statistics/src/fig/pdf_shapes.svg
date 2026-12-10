@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320">
+  <rect width="900" height="320" fill="#ffffff"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222">
+    <!-- Panel 1: Uniform -->
+    <line x1="60" y1="255" x2="300" y2="255" stroke="#333333" stroke-width="1.4"/>
+    <line x1="60" y1="255" x2="60" y2="60" stroke="#333333" stroke-width="1.4"/>
+    <rect x="90" y="155" width="170" height="100" fill="#DCEAF7" stroke="#1F6FB2" stroke-width="1.6"/>
+    <text x="90" y="275" font-size="12">0</text>
+    <text x="248" y="275" font-size="12">1</text>
+    <text x="255" y="150" font-size="12">1</text>
+    <text x="168" y="300" font-size="13" font-weight="bold">Unif(0,1)</text>
+    <text x="66" y="72" font-size="12">f(x)</text>
+
+    <!-- Panel 2: Exponential -->
+    <line x1="340" y1="255" x2="580" y2="255" stroke="#333333" stroke-width="1.4"/>
+    <line x1="340" y1="255" x2="340" y2="60" stroke="#333333" stroke-width="1.4"/>
+    <path d="M340,105 C380,150 430,205 580,240 L580,255 L340,255 Z" fill="#DCEAF7" stroke="none"/>
+    <path d="M340,105 C380,150 430,205 580,240" fill="none" stroke="#1F6FB2" stroke-width="1.8"/>
+    <text x="340" y="275" font-size="12">0</text>
+    <text x="330" y="100" font-size="12">λ</text>
+    <text x="430" y="300" font-size="13" font-weight="bold">Expo(λ)：无记忆</text>
+    <text x="346" y="72" font-size="12">f(x)</text>
+
+    <!-- Panel 3: Normal -->
+    <line x1="620" y1="255" x2="870" y2="255" stroke="#333333" stroke-width="1.4"/>
+    <line x1="620" y1="255" x2="620" y2="60" stroke="#333333" stroke-width="1.4"/>
+    <path d="M620,240 C670,238 700,215 720,150 C735,100 745,78 750,78 C755,78 765,100 780,150 C800,215 830,238 870,240 L870,255 L620,255 Z" fill="#DCEAF7" stroke="none"/>
+    <path d="M620,240 C670,238 700,215 720,150 C735,100 745,78 750,78 C755,78 765,100 780,150 C800,215 830,238 870,240" fill="none" stroke="#1F6FB2" stroke-width="1.8"/>
+    <text x="742" y="275" font-size="12">μ</text>
+    <text x="712" y="300" font-size="13" font-weight="bold">N(μ,σ²)：68-95-99.7%</text>
+    <text x="626" y="72" font-size="12">f(x)</text>
+  </g>
+</svg>
