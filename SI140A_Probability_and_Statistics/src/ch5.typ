@@ -204,6 +204,23 @@ $ "Pr"(X >= mu + epsilon) <= exp(-epsilon^2\/(2sigma^2)). $
 #cn[把这个结果和 CLT 的尾概率对比：CLT 说这个概率约为 $1-Phi(epsilon\/sigma)$，量级是 $e^(-epsilon^2\/(2sigma^2))\/("常数" dot epsilon\/sigma)$，两者*指数部分完全一致*——Chernoff 在正态上几乎不松。]
 ]
 
+#ex([作业 12 · P2：指数和的下尾 Chernoff 界（$S_n <= n\/2$）])[
+  设 $X_1, dots, X_n$ iid $tilde "Expo"(1)$，$S_n = sum_(i=1)^n X_i$。
+  用 Chernoff 不等式求 $Pr(S_n <= n\/2)$ 的最紧上界：写出 $M_(S_n)(t)$，求出使界最小的 $t$，并把最终答案写成关于 $n$ 的形式。
+  #cn[读题：这是*下尾*（$S_n <= n/2$），所以要用 $t < 0$ 的 Chernoff 公式 $Pr(S_n <= a) <= e^(-t a) M_(S_n)(t)$；
+  本题不需要写 Gamma 密度，只要 $M_X(t) = 1\/(1-t)$（$t<1$）然后乘 $n$ 次。目标是"求最小"，所以求导、解 $t$、再代回。]
+  #eng[
+    For $t < 1$, $M_X (t) = 1\/(1-t)$, so by independence $M_(S_n)(t) = (M_X (t))^n = (1-t)^(-n)$.
+    For $t < 0$, the event $\{S_n <= n\/2\}$ implies $\{e^(t S_n) >= e^(t n\/2)\}$, so
+    $Pr(S_n <= n\/2) <= e^(-t n\/2) M_(S_n)(t) = e^(-t n\/2) (1-t)^(-n) =: g(t)$.
+    Let $h(t) = ln g(t) = -t n\/2 - n ln(1-t)$. Then $h'(t) = -n\/2 + n\/(1-t)$, which is zero when
+    $1-t = 2$, i.e. $t = -1 < 0$. Since $h''(t) = n\/(1-t)^2 > 0$, $t = -1$ minimizes the bound. Therefore
+    $Pr(S_n <= n\/2) <= e^(n\/2) 2^(-n) = (e^(1\/2)\/2)^n = (sqrt(e)\/2)^n approx e^(-0.193 n)$.
+  ]
+  #cn[三个检查：① 下尾用 $t<0$，不要照抄上尾的 $t>0$；② 指数分布的 MGF 只在 $t<1$ 存在，写积分前先限定 $t<1$；
+  ③ 最终写成 $((sqrt(e))\/2)^n$ 或 $e^(-0.193n)$，并记住它比 Markov/Chebyshev 的 $1\/n$ 衰减快。]
+]
+
 === 6.2.5 Hoeffding 界：有界 + 独立，换成 $n$ 的指数
 
 #term("霍夫丁不等式", "Hoeffding's inequality")：设 $X_1, dots, X_n$ 相互独立，$E[X_i]=mu$，且 $a <= X_i <= b$，则对任意 $epsilon > 0$
@@ -241,6 +258,27 @@ so $[hat(p) - epsilon, hat(p) + epsilon]$ is a $(1-delta)$ confidence interval f
 
 #phrase([By Hoeffding's inequality, with probability at least $1-delta$ the sample mean lies within $epsilon$ of its expectation, where $epsilon = sqrt(ln(2\/delta)\/(2 n))$.], [考场上先写这句话，再代数字——过程分就在这里。])
 
+#ex([作业 12 · P1：同一个事件，Markov / Chebyshev / Hoeffding 三个界])[
+  设 $X_1, dots, X_n$ iid $tilde "Unif"(0,2)$，$overline(X)_n$ 是样本均值。
+  (a) 取 $n = 100$，分别用 Markov 不等式与 Chebyshev 不等式给 $P(overline(X)_(100) >= 5\/4)$ 的上界，哪一个更小？
+  (b) 用 Hoeffding 不等式求最小的正整数 $n$，使 Hoeffding 界能保证 $P(|overline(X)_n - 1| >= 1\/4) <= 0.05$。
+  #cn[读题：$X_i tilde "Unif"(0,2)$ 给出 $mu = 1$ 与 $sigma^2 = (2-0)^2\/12 = 1\/3$。
+  (a) 对 $overline(X)_(100)$ 用 Markov 只需要期望 $1$；用 Chebyshev 需要 $"Var"(overline(X)_(100)) = (1\/3)\/100 = 1\/300$。
+  (b) Hoeffding 里范围是 $b-a = 2$，指数里要除以 $(b-a)^2 = 4$——这是常见的漏项。]
+  #eng[
+    (a) $E[overline(X)_(100)] = 1$ and $op("Var")(overline(X)_(100)) = (1\/3)\/100 = 1\/300$.
+    Markov: $P(overline(X)_(100) >= 5\/4) <= frac(1, 5\/4) = 4\/5 = 0.8$.
+    Chebyshev: $P(overline(X)_(100) - 1 >= 1\/4) <= P(|overline(X)_(100) - 1| >= 1\/4) <= frac(1\/300, (1\/4)^2) = frac(16,300) = frac(4,75) approx 0.0533$.
+    Chebyshev gives the smaller upper bound.
+    (b) By Hoeffding's inequality with $b-a = 2$ and $epsilon = 1\/4$,
+    $P(|overline(X)_n - 1| >= 1\/4) <= 2 exp(-frac(2n(1\/4)^2, 2^2)) = 2 e^(-n\/32)$.
+    We need $2 e^(-n\/32) <= 0.05$, i.e. $e^(-n\/32) <= 0.025$, so $n >= 32 ln 40 approx 118.0$.
+    The smallest positive integer is $n = 119$.
+  ]
+  #cn[*中文要点：*① 三个界的信息量不同：Markov 只用均值（0.8）、Chebyshev 用方差（0.0533）、Hoeffding 用范围（指数衰减）；
+  ② Hoeffding 指数 $= 2n epsilon^2\/(b-a)^2 = 2n(1\/16)\/4 = n\/32$，不是 $n\/8$；③ 边界检查：$n=118$ 时 $2e^(-118\/32) approx 0.0501 > 0.05$，$n=119$ 时约 $0.0486 <= 0.05$。]
+]
+
 == 6.3 Jensen、Cauchy–Schwarz 与 KL：三条一句话结论
 
 #term("詹森不等式", "Jensen's inequality")：若 $g$ 是凸函数，则 $E[g(X)] >= g(E[X])$；若 $g$ 凹，不等号反向。等号成立当且仅当 $g$ 在 $X$ 的支撑上是仿射的（或 $X$ 几乎必然是常数）。
@@ -274,6 +312,33 @@ $D(p upright("||") r) = -sum_j p_j log_2 (r_j\/p_j) = -E_p [log_2 Y] >= -log_2 E
 
 #tip[*顺带一个必考小结论*：$n$ 个取值的离散分布，熵最大为 $log_2 n$，在均匀分布取到。证明同样是 Jensen：令 $Y = 1\/p_J$，则 $E[Y] = sum_j p_j dot (1\/p_j) = n$，于是
 $H(X) = sum_j p_j log_2 (1\/p_j) = E[log_2 Y] <= log_2 E[Y] = log_2 n.$]
+
+=== 6.3.1 熵：Jensen 的另一个考场脸
+
+#term("熵", "entropy")：离散型 $X$ 取 $n$ 个不同值、概率 $p_1,dots,p_n$ 时
+$H(X) = sum_(j=1)^n p_j log_2 (1\/p_j)$。它衡量"平均信息量"，是纯 Jensen 题：
+$H <= log_2 n$（在均匀分布取到），因为 $Y = 1\/p_J$ 时 $E[Y] = sum p_j (1\/p_j) = n$，而 $log_2$ 是凹函数。
+
+*固定一个概率后的最大熵*（作业 11 P5 的考试版）：若 $p_1 = p$ 固定，其余概率在 $1-p$ 上分配，则用 Jensen 得
+$H_max(p) = -p log_2 p - (1-p)log_2(1-p) + (1-p)log_2 3$，等号在 $p_2=p_3=p_4=(1-p)\/3$ 取到。
+
+#ex([作业 11 · P5：固定 $p_1=p$，证明 $p_2=p_3=p_4$ 时熵最大])[
+  设 $X$ 取四个不同值，概率 $p_1,p_2,p_3,p_4 > 0$，$sum p_i = 1$，且 $p_1 = p$ 固定（$0<p<1$）。
+  用 Jensen 不等式证明 $H(X)$ 在 $p_2 = p_3 = p_4 = (1-p)\/3$ 时最大，并写出最大值 $H_max(p)$。
+  #cn[读题：把 $p_2,p_3,p_4$ 的部分写成"剩余概率 $(1-p)$ 乘以一个三值分布 $q_i = p_i\/(1-p)$ 的熵"，这样 $sum q_i = 1$，才能用 Jensen。
+  $log_2 x$ 是凹函数，Jensen 给 $E[log_2 Y] <= log_2 E[Y]$；等号条件是 $Y$ 为常数，即 $q_2=q_3=q_4$。]
+  #eng[
+    Write $H(X) = -p log_2 p + sum_(i=2)^4 p_i log_2 (1\/p_i)$. Let $q_i = p_i\/(1-p)$, so $q_i > 0$ and $sum_(i=2)^4 q_i = 1$. Then
+    $sum_(i=2)^4 p_i log_2 (1\/p_i) = (1-p) sum_(i=2)^4 q_i log_2 frac(1, (1-p) q_i)$.
+    Since $x |-> log_2 x$ is concave, Jensen's inequality gives
+    $sum_(i=2)^4 q_i log_2 frac(1,(1-p)q_i) <= log_2 sum_(i=2)^4 q_i frac(1,(1-p)q_i) = log_2 frac(3,1-p)$,
+    with equality iff $q_2 = q_3 = q_4 = 1\/3$, i.e. $p_2 = p_3 = p_4 = (1-p)\/3$. Therefore
+    $H_max (p) = -p log_2 p - (1-p) log_2 (1-p) + (1-p) log_2 3$.
+  ]
+  #cn[*中文要点：*① 凹函数的 Jensen 方向是 $E[f(Y)] <= f(E[Y])$，这里 $Y = 1\/((1-p)q_I)$；
+  ② 最后一项 $(1-p)log_2 3$ 来自"剩余概率均分给 3 个值"——均分给 $m$ 个值就是 $(1-p)log_2 m$；
+  ③ 特别地 $p=1\/4$ 时 $H_max = log_2 4 = 2$（四项均匀），可用来验算。]
+]
 
 == 6.4 大数定律与 CLT：三句话的区别
 
@@ -395,6 +460,27 @@ Finally, take $Z = X$ with probability $1\/2$ and $Z = -X$ otherwise.
 
 #tip[期末若考，只会这样问：① 给 $f$ 和 $g$，求 $C$；② 求接受率或"平均要试几次"；③ 问"被接受的样本服从什么分布"（答：$f$）；④ 给一个具体的 $Y$ 和 $U$，问接不接受。不会让你写循环，也不会考多维。]
 
+#ex([作业 11 · P2：两个提议分布 $g_1, g_2$ 的 $C$ 与接受率])[
+  目标 PDF $f(x) = 12x(1-x)^2$（$0<x<1$），两个提议：$g_1(x)=1$ 与 $g_2(x)=2(1-x)$（都在 $0<x<1$）。
+  (a) 分别求满足 $f(x) <= C_i g_i(x)$ 的最小 $C_i$、单次接受概率 $1\/C_i$，判断哪个更高效；
+  (b) 选 $g_2$：用逆变换法生成提议、写出接受条件，并给出获得一个样本的期望尝试次数。
+  #cn[读题：(a) 求 $f\/g$ 的最大值（上确界），用求导；$g_1$ 的 $f\/g_1=12x(1-x)^2$ 在 $x=1\/3$ 取最大，$g_2$ 的 $f\/g_2 = 6x(1-x)$ 在 $x=1\/2$ 取最大。
+  (b) $g_2$ 的 CDF 是 $G_2(x)=2x-x^2$，反解 $U=2X-X^2$ 得 $X=1 - sqrt(1-U)$，由于 $1-U$ 与 $U$ 同分布，写成 $1 - sqrt(U)$ 也可。
+  接受条件就是 $V <= f(X)\/(C_2 g_2(X))$。]
+  #eng[
+    (a) For $g_1$: $f(x)\/g_1(x) = 12x(1-x)^2$. Differentiating gives $12(1-x)(1-3x)$, so the maximum is at $x=1\/3$ and
+    $C_1 = 12 dot (1\/3)(2\/3)^2 = 16\/9$, hence $1\/C_1 = 9\/16 = 0.5625$.
+    For $g_2$: $f(x)\/g_2(x) = 6x(1-x)$, maximized at $x = 1\/2$, so $C_2 = 6 dot (1\/2)(1\/2) = 3\/2$ and $1\/C_2 = 2\/3 approx 0.667$.
+    Since $1\/C_2 > 1\/C_1$, $g_2$ is the more efficient proposal.
+    (b) The CDF of $g_2$ is $G_2(x) = integral_0^x 2(1-t) dif t = 2x - x^2$. Drawing $U tilde "Unif"(0,1)$, solve $U = 2X - X^2$:
+    $X = 1 - sqrt(1-U)$ (the branch in $(0,1)$), which has the same distribution as $1 - sqrt(U)$.
+    Draw $V tilde "Unif"(0,1)$ independently and accept $X$ if
+    $V <= frac(f(X), C_2 g_2(X)) = frac(12X(1-X)^2, (3\/2) dot 2(1-X)) = 4X(1-X)$.
+    Each acceptance probability is $1\/C_2 = 2\/3$, and the number of attempts is geometric with mean $C_2 = 3\/2$.
+  ]
+  #cn[别把"效率"和"尝试次数"写反：接受概率是 $1\/C$，平均尝试次数是 $C$。$C_1 = 16\/9 approx 1.78$ 次、$C_2 = 3\/2 = 1.5$ 次。]
+]
+
 == 6.7 蒙特卡洛（三）：用样本均值估积分、概率与 $pi$
 
 一切从这一行开始（它就是 SLLN 的工程版）：
@@ -439,6 +525,25 @@ so $"Var"(g(U)) = 10.283 - pi^2 approx 0.414$ and $"Var"(hat(pi)_2) = 0.414\/n$.
 
 #cn[对照上题 (a) 的实际标准差：$sigma = 1.64\/sqrt(N)$，$N = 10^4$ 时典型误差约 $0.016$，而 Hoeffding 在同一个 $N$ 只保证 $epsilon = sqrt(8 ln 40 \/ 10^4) approx 0.054$——松了 3 倍多，因为 Hoeffding 要在 $[0,4]$ 上*所有*分布里同时成立。两者的收敛速度都是 $1\/sqrt(N)$，差别只在常数：Hoeffding 是 $sqrt(8 ln(2\/delta)) approx 5.43$，$sigma$ 型是 $1.64$（$delta = 0.05$）。*问"典型误差"用 $sigma\/sqrt(N)$，问"保证"用 Hoeffding。*]
 
+#ex([作业 11 · P3：两个无偏 MC 估计量的方差与所需样本量])[
+  要估 $I = integral_0^1 x^2 dif x = 1\/3$，$U_1,dots,U_n "iid" tilde "Unif"(0,1)$。
+  Method A：$hat(I)_A = (1\/n) sum_(i=1)^n U_i^2$；Method B：$hat(I)_B = frac(1, 2n) sum_(i=1)^n [U_i^2 + (1-U_i)^2]$。
+  (a) 求 $E[hat(I)_A]$、$E[hat(I)_B]$，是否都无偏？
+  (b) 求 $op("Var")(hat(I)_A)$、$op("Var")(hat(I)_B)$（关于 $n$）；若要求方差不超过 $1\/1800$，各自最少需要多少样本？哪个方差更小？
+  #cn[读题：Method B 里令 $Y_i = U_i^2 + (1-U_i)^2 = 2U_i^2 - 2U_i + 1$，先求 $E[Y_i] = 2\/3$ 与 $E[Y_i^2] = 7\/15$，再算方差。
+  最外面的 $1\/n$ 或 $1\/(2n)$ 在平方时不要漏掉。]
+  #eng[
+    (a) $E[U_i^2] = 1\/3$, so $E[hat(I)_A] = 1\/3 = I$.
+    $E[Y_i] = 2 E[U_i^2] - 2 E[U_i] + 1 = 2\/3$, so $E[hat(I)_B] = (1\/2) dot (2\/3) = 1\/3 = I$. Both are unbiased.
+    (b) $op("Var")(U_i^2) = E[U_i^4] - (E[U_i^2])^2 = 1\/5 - 1\/9 = 4\/45$, so $op("Var")(hat(I)_A) = frac(4, 45n)$.
+    $E[Y_i^2] = E[(2U_i^2 - 2U_i + 1)^2] = 4 E[U_i^4] + 4 E[U_i^2] + 1 - 8 E[U_i^3] + 4 E[U_i^2] - 4 E[U_i] = 7\/15$,
+    so $op("Var")(Y_i) = 7\/15 - (2\/3)^2 = 1\/45$ and $op("Var")(hat(I)_B) = frac(1, 4n) dot op("Var")(Y_i) = frac(1, 180n)$.
+    $frac(4, 45n) <= frac(1, 1800)$ requires $n >= 160$; $frac(1, 180n) <= frac(1, 1800)$ requires $n >= 10$.
+    Since $1\/(180n) < 4\/(45n)$, Method B has smaller variance.
+  ]
+  #cn[$E[Y_i^2]$ 的展开要逐项配对：$(2U^2 - 2U + 1)^2 = 4U^4 + 4U^2 + 1 - 8U^3 + 4U^2 - 4U$；常数项 $E[1] = 1$、$E[U] = 1\/2$、$E[U^2]=1\/3$、$E[U^3]=1\/4$、$E[U^4]=1\/5$。]
+]
+
 == 6.8 蒙特卡洛（四）：重要性采样
 
 两个动机：$f$ 采样不了；或事件太稀有，普通 MC 撒 $10^15$ 个点才中一个（全是 0，方差 0，答案也是 0）。
@@ -472,9 +577,37 @@ $ hat(p) = (1\/n) sum_(j=1)^n I\{Y_j > 8\} e^(-8Y_j + 32), quad Y_j tilde N(8,1)
 
 #warn[重要性采样最反直觉的一点：*无偏不等于低方差*。若 $g$ 的尾巴比 $f$ 薄（比如用 $N(0,1)$ 去估 $N(0,1)$ 的 $10 sigma$ 尾），少数样本的 $w$ 会巨大，方差可能无穷大，估出来的数忽大忽小。选择 $g$ 的原则是"$f\/g$ 有界、且尽量平"；理论最优是 $g prop |h| f$（此时方差为 0），但那个 $g$ 往往也采样不了。]
 
+#ex([作业 11 · P4：重要性采样估尾部概率，$g$ 的支撑必须盖住目标])[
+  设 $X tilde "Unif"(0,1)$，要估 $p = P(X > 7\/8)$。提议分布
+  $g(y) = cases(4\/7 & quad 0 < y <= 7\/8, 4 & quad 7\/8 < y < 1, 0 & quad "otherwise")$，
+  取 $Y_1,dots,Y_n "iid" tilde g$。
+  (a) 验证 $g$ 是合法 PDF；构造 $p$ 的重要性采样估计量并证明其期望等于 $p$（无偏）；若改用 "$Y_i > 7\/8$ 的比例" 来估，正确吗？算出其期望。
+  (b) 8 个独立样本全都不满足 $X > 7\/8$（标准 MC）与全都不满足 $Y > 7\/8$（用 $g$ 的重要性采样）的概率各是多少？
+  再考虑提议 $h(y) = 8$（$0<y<1\/8$）：它能用于标准的重要性采样公式吗？说明理由。
+  #cn[读题：$g$ 在 $7\/8$ 处跳变，积分分两段；权重大小 $(1\/g)$ 在尾部是 $1\/4$、在 $(0,7\/8]$ 是 $7\/4$。
+  若直接用比例 $\hat q = (1\/n)sum I(Y_i>7\/8)$，那是"把 $g$ 的样本当成均匀样本"，期望为 $P_g(Y>7\/8)=1\/2$，不是 $p=1\/8$。
+  (b) 的 $h$ 支撑只在 $(0,1\/8)$，尾部一个样本都不可能有。]
+  #eng[
+    (a) $integral_(-oo)^(oo) g(y) dif y = (4\/7)(7\/8) + 4(1\/8) = 1\/2 + 1\/2 = 1$, so $g$ is a valid PDF.
+    The importance-sampling estimator is $hat(p) = (1\/n) sum_(i=1)^n I(Y_i > 7\/8) \/ g(Y_i)$, with $Y_i "iid" tilde g$.
+    Its expectation is
+    $E[hat(p)] = integral I(y > 7\/8) frac(1,g(y)) g(y) dif y = integral_(7\/8)^1 dif y = 1\/8 = p$,
+    so $hat(p)$ is unbiased.
+    If instead $hat(q) = (1\/n) sum_(i=1)^n I(Y_i > 7\/8)$, then $E[hat(q)] = P_g(Y > 7\/8) = integral_(7\/8)^1 4 dif y = 1\/2 != 1\/8$, so it is biased.
+    (b) Under standard MC, $P(X <= 7\/8) = 7\/8$, so the probability that all 8 samples miss is $(7\/8)^8$.
+    Under $g$, $P_g(Y <= 7\/8) = integral_0^(7\/8) 4\/7 dif y = 1\/2$, so the probability that all 8 miss is $(1\/2)^8 = 1\/256$.
+    The proposal $h$ has support $(0,1\/8)$, where $I(y > 7\/8) = 0$ for every sample; hence $hat(p) = 0$ with probability 1,
+    and the support condition ($g>0$ wherever $h dot f != 0$) fails, so $h$ cannot be used.
+  ]
+  #cn[*中文要点：*① 重要性采样的正确写法是 $I(Y>7\/8)\/g(Y)$，不是只有 $I$；② $g$ 的尾部密度 4 是均匀密度 1 的 4 倍，样本更多地落在尾部，这正是重要性采样的目的；
+  ③ 支撑条件 $g(y)>0$ wherever $h(y)f(y)>0$ 不能违背；④ 标准 MC 全是 0 的概率 $(7\/8)^8 approx 0.3436$，重要性采样改进到 $1\/256 approx 0.0039$。]
+]
+
 == 6.9 作业原题精讲
 
 #hwtag(9) 作业 9 前三题把本章三种"手算"各考了一遍：逆变换（第 2 题）、接受概率（第 3 题）、CLT 定 $n$（第 4 题）。下面两题是期末最可能改一改就上的原型。
+
+#tip[2026 年 12 月新布置的作业 11（P2–P5）与作业 12（P1、P2）已并入本章正文：接受-拒绝的两种提议（6.6）、MC 估计量的方差与样本量（6.7）、重要性采样的支撑条件（6.8）、固定 $p_1$ 的最大熵（6.3.1）、Markov / Chebyshev / Hoeffding 比较与指数和的下尾 Chernoff（6.2.5、6.2.4）。本章末尾 6.9.3 有索引表。]
 
 #block(breakable: false)[
 === 6.9.1 作业 9 第 2 题：分段 CDF 的逆变换
@@ -515,6 +648,18 @@ Hence $X | A tilde "Expo"(2lambda)$.
 
 #cn[把这件事翻译成本章的语言：目标密度 $f(x) = 2lambda e^(-2lambda x)$，提议密度 $g(x) = lambda e^(-lambda x)$，$f\/g = 2e^(-lambda x) <= 2$，所以 $C = 2$；接受概率 $f\/(C g) = e^(-lambda x)$ 正好就是题里的 $e^(-lambda X)$，而 $"Pr"(A) = 1\/C = 1\/2$——*作业题就是接受-拒绝的一个特例*。看懂这一层，6.6 的三条结论就不用背了。]
 ]]
+
+=== 6.9.3 作业 11/12 在本章的落点（索引）
+
+#table(columns: (auto, auto, 1fr), inset: (x: 6pt, y: 3pt),
+  [作业], [本节], [原型 / 动作],
+  [11 P2], [6.6], [两个提议 $g_1,g_2$：求 $C$、接受率、逆变换与接受条件],
+  [11 P3], [6.7], [两个无偏估计量的方差与样本量（对称性方差缩减）],
+  [11 P4], [6.8], [重要性采样：权重、无偏性、支撑条件],
+  [11 P5], [6.3.1], [固定 $p_1$ 的最大熵（Jensen，凹函数方向）],
+  [12 P1], [6.2.5], [Markov / Chebyshev / Hoeffding 三个界比较],
+  [12 P2], [6.2.4], [指数和的下尾 Chernoff 界（$t<0$）],
+)
 
 == 6.10 本章易错点
 

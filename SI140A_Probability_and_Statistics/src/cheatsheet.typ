@@ -1,5 +1,5 @@
 // 考场公式纸：A4 双面，纯黑白。单独编译：
-// typst compile cheatsheet.typ "../SI140A_Formula_Sheet_A4_Double_Sided.pdf"
+// typst compile --root ../../.. cheatsheet.typ "../概率论与数理统计_期末公式速查_A4双面.pdf"
 #set page(paper: "a4", margin: (x: 1.2cm, y: 1.0cm))
 #set text(font: ("Helvetica Neue", "Hiragino Sans GB", "Heiti SC"), size: 8.2pt, lang: "zh", region: "cn")
 #set par(leading: 0.58em, spacing: 0.45em, justify: true)
@@ -103,6 +103,8 @@ $Phi(1)=0.841$，$Phi(1.96)=0.975$，$Phi(2)=0.977$；$e^(-1)=0.368$，$e^(-2)=0
 - $"Var"(X)=0 <=>$ $X$ 几乎必然等于常数。
 - 若 $X,Y$ 独立，则 $E[g(X)h(Y)]=E[g(X)]E[h(Y)]$。
 - 二元正态的任一线性组合仍正态；$X,Y$ 独立 $<=>$ $"Cov"=0$。
+- 熵：$H=sum p_i log_2(1\/p_i) <= log_2 n$（均匀取等）；固定 $p_1=p$ 其余 3 值等分时 $H_max=-p log_2 p-(1-p)log_2(1-p)+(1-p)log_2 3$。
+- 蒙特卡洛：$"Var"(hat H)="Var"(h)\/n$；接受-拒绝 $C >= sup f\/g$、接受率 $1\/C$、平均尝试 $C$；重要性采样 $hat H=frac(1,n) sum h(Y) f(Y)\/g(Y)$，要求 $g>0$ 于 $h f != 0$ 处。
 
 #pagebreak()
 

@@ -11,7 +11,7 @@ This is a personal collection, not official course material. Each pack is built 
 
 | Code | Course | Term / Instructor | Review pack | Formula sheet | Size |
 |---|---|---|---|---|---|
-| **SI140A** | Probability and Statistics for EECS | 2026 Fall · Wen Dingzhu / Wu Youlong | [`SI140A_Probability_and_Statistics_Final_Review.pdf`](SI140A_Probability_and_Statistics/SI140A_Probability_and_Statistics_Final_Review.pdf) | [`SI140A_Formula_Sheet_A4_Double_Sided.pdf`](SI140A_Probability_and_Statistics/SI140A_Formula_Sheet_A4_Double_Sided.pdf) | 140 pp + 2 pp |
+| **SI140A** | Probability and Statistics for EECS | 2026 Fall · Wen Dingzhu / Wu Youlong | [`SI140A_Probability_and_Statistics_Final_Review.pdf`](SI140A_Probability_and_Statistics/SI140A_Probability_and_Statistics_Final_Review.pdf) | [`SI140A_Formula_Sheet_A4_Double_Sided.pdf`](SI140A_Probability_and_Statistics/SI140A_Formula_Sheet_A4_Double_Sided.pdf) | 146 pp + 2 pp |
 
 More courses will be added with the same structure.
 

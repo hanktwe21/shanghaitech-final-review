@@ -866,6 +866,83 @@ Q5 里两者相等，是因为后验正态、对称、单峰。这道自编题�
   题目说"MAP"就写众数，说"MMSE"或"最小均方误差"就写后验均值。]
 ]
 
+=== 5.10.1 作业 12 P3：两阶段认证的首步分析
+
+#hwtag(12)
+
+#ex([作业 12 · P3：两阶段反复测试的期望时间])[
+  产品要过两阶段认证。阶段 1 每次测试耗时 1 单位：以 1\/3 概率失败、重新做阶段 1，以 2\/3 概率进入阶段 2；
+  阶段 2 每次测试耗时 2 单位：以 1\/2 概率失败并回到阶段 1，以 1\/2 概率通过、完成认证。各次测试独立。
+  从阶段 1 出发，用首步分析与全期望公式求完成认证的期望总时间。
+  #cn[读题：只有两个未知量 $E_1$、$E_2$（分别是从阶段 1、阶段 2 出发的期望剩余时间）。"首步分析"就是"只看第一步，把之后的期望再写回 $E_1,E_2$"：
+  阶段 1 的一句是 $E_1 = 1 + (1/3)E_1 + (2/3)E_2$，阶段 2 的一句是 $E_2 = 2 + (1/2)E_1$——两个方程、两个未知数，解出来即可。]
+  #eng[
+    Let $E_1$ and $E_2$ be the expected remaining time starting from Stage 1 and Stage 2. By first-step analysis and the law of total expectation,
+    $E_1 = 1 + frac(1,3) E_1 + frac(2,3) E_2, quad E_2 = 2 + frac(1,2) E_1$.
+    From the second equation, $E_2 = 2 + E_1\/2$. Substituting into the first,
+    $E_1 = 1 + frac(E_1,3) + frac(2,3)(2 + frac(E_1,2)) = frac(7,3) + frac(2,3) E_1$,
+    hence $frac(E_1,3) = frac(7,3)$ and $E_1 = 7$.
+  ]
+  #cn[*中文要点：*① 两个方程的"边"必须对应：阶段 1 失败留在阶段 1、成功进阶段 2，所以是用 $(1/3)E_1 + (2/3)E_2$；
+  ② 验算代回：$E_2 = 2 + 7/2 = 11/2$，$1 + 7/3 + (2/3)(11/2) = 1 + 7/3 + 11/3 = 7$，一致；③ 本题与 5.6 的"首步分析"是同一个套路，只是状态从"字符串匹配"换成了"认证阶段"。]
+]
+
+=== 5.10.2 作业 12 P4：$min(X,Y)$ 的条件期望、Adam 与协方差
+
+#hwtag(12)
+
+#ex([作业 12 · P4：$X tilde "Unif"(0,2)$，$Y tilde "Unif"(0,1)$，$Z = min(X,Y)$])[
+  设 $X$ 与 $Y$ 独立，$X tilde "Unif"(0,2)$，$Y tilde "Unif"(0,1)$，$Z = min(X,Y)$。
+  (a) 求 $g(x) = E[Z | X = x]$（$0 < x < 2$），并写出 $E[Z|X]$ 的分段表达式；
+  (b) 用 Adam 律与条件期望的性质求 $E[Z]$ 与 $op("Cov")(X,Z)$。
+  #cn[读题：$g(x)$ 是"给定 $X=x$，把 $Y$ 平均掉"。因为 $Y$ 的支撑是 $(0,1)$，$0<x<1$ 与 $1<=x<2$ 两段 $min$ 的行为完全不同，必须分段。
+  (b) 里 $E[X Z] = E[X E[Z|X]] = E[X g(X)]$（"取已知"：给定 $X$ 后 $X$ 就是常数），不要直接对联合密度做二重积分。]
+  #eng[
+    (a) Given $X=x$, by LOTUS with $Y tilde "Unif"(0,1)$,
+    $g(x) = E[Z|X=x] = integral_0^1 min(x,y) dif y$.
+    If $0 < x < 1$: $y <= x$ gives $min(x,y)=y$, $y>x$ gives $min(x,y)=x$, so
+    $g(x) = integral_0^x y dif y + integral_x^1 x dif y = frac(x^2,2) + x(1-x) = x - frac(x^2,2)$.
+    If $1 <= x < 2$: every $y in (0,1)$ satisfies $y <= x$, so $min(x,y)=y$ and
+    $g(x) = integral_0^1 y dif y = 1\/2$.
+    Therefore
+    $E[Z|X] = cases(X - X^2\/2 & quad 0 < X < 1, 1\/2 & quad 1 <= X < 2)$.
+    (b) By Adam's law and the density $f_X(x) = 1\/2$ on $(0,2)$,
+    $E[Z] = E[E[Z|X]] = frac(1,2) integral_0^1 (x - frac(x^2,2)) dif x + frac(1,2) integral_1^2 frac(1,2) dif x = frac(1,2) dot frac(1,3) + frac(1,4) = frac(5,12)$.
+    Next, by the taking-out-what-is-known property, $E[X Z] = E[X E[Z|X]] = E[X g(X)]$:
+    $E[X g(X)] = frac(1,2) integral_0^1 x(x - frac(x^2,2)) dif x + frac(1,2) integral_1^2 x dot frac(1,2) dif x = frac(1,2)(frac(1,3) - frac(1,8)) + frac(3,8) = frac(23,48)$.
+    Since $E[X] = 1$,
+    $op("Cov")(X,Z) = E[X Z] - E[X]E[Z] = frac(23,48) - frac(5,12) = frac(1,16)$.
+  ]
+  #cn[*中文要点：*① 分段点是 $x=1$（$Y$ 的支撑上限）；② $E[X g(X)]$ 里的 $X$ 不能换成 $E[X]$——$X$ 与 $g(X)$ 不独立；
+  ③ 量级检查：$Z <= Y$ 所以 $E[Z] <= E[Y] = 1/2$，答案 $5/12 approx 0.417$ 合理；④ $op("Cov")(X,Z) > 0$：$X$ 越大，$Z$ 也越倾向于变大，方向合理。]
+]
+
+=== 5.10.3 作业 12 P5：两模式混合的 Adam / Eve（组间方差是主角）
+
+#hwtag(12)
+
+#ex([作业 12 · P5：模式 $S$ 决定成功率，$N|S tilde "Bin"(4, p_S)$])[
+  系统每天以等概率选一个模式 $S in {0,1}$ 并保持一天：$P(S=0)=P(S=1)=1/2$。每天发送 4 个包。
+  若 $S=0$，每包成功概率 $1\/4$；若 $S=1$，每包成功概率 $3\/4$；给定模式各包独立。$N$ 为成功包总数。
+  (a) 求 $E[N|S]$、$op("Var")(N|S)$，再用 Adam 律与 Eve 律求 $E[N]$、$op("Var")(N)$；
+  (b) 另一方案：每包独立以 $1\/2$ 成功，总数 $M$。求 $E[M]$、$op("Var")(M)$，与 $E[N]$、$op("Var")(N)$ 比较，并用 Eve 律的两项解释为什么第一方案方差更大。
+  #cn[读题：这是"先选模式、再做独立试验"的两阶段混合。给定 $S$ 时 $N tilde "Bin"(4,p_S)$，所以 $E[N|S]=4p_S$、$op("Var")(N|S)=4p_S(1-p_S)$。
+  (b) 里 $M tilde "Bin"(4,1/2)$；比较方差时把 Eve 律拆开——组内项 $E[op("Var")(N|S)]$ 一样，差别全在组间项 $op("Var")(E[N|S])$。]
+  #eng[
+    (a) Given $S=s$, $N tilde "Bin"(4,p_s)$, so $E[N|S=s] = 4p_s$ and $op("Var")(N|S=s) = 4p_s(1-p_s)$.
+    Hence $E[N|S=0] = 1$, $E[N|S=1] = 3$, and $op("Var")(N|S=0) = op("Var")(N|S=1) = 4 dot (1\/4)(3\/4) = 3\/4$.
+    By Adam's law, $E[N] = E[E[N|S]] = \/2(1+3) = 2$.
+    By Eve's law,
+    $op("Var")(N) = E[op("Var")(N|S)] + op("Var")(E[N|S]) = frac(3,4) + frac((3-1)^2,4) = frac(3,4) + 1 = frac(7,4)$.
+    Here $E[N|S]$ takes the values $1$ and $3$ with probability $1\/2$ each, and a two-point distribution with mean 2 has variance $1$.
+    (b) $M tilde "Bin"(4,1\/2)$, so $E[M] = 2$ and $op("Var")(M) = 4 dot (1\/2)(1\/2) = 1$.
+    The means are equal, while $op("Var")(N) = 7\/4 > 1 = op("Var")(M)$. In Eve's law the within-mode variance is
+    $E[op("Var")(N|S)] = 3\/4$, which is actually smaller than $op("Var")(M) = 1$; but the between-mode variance
+    $op("Var")(E[N|S]) = 1$ is nonzero because $E[N|S]$ jumps between 1 and 3 with the randomly chosen mode. That extra term is what makes $op("Var")(N)$ larger.
+  ]
+  #cn[*中文要点：*① 给定 $S$ 后仍是二项，不要直接写 $N tilde "Bin"(4,1/2)$；② $E[N|S]$ 的方差用"只取 1 和 3、各 $1/2$"算：$(1-2)^2\/2 + (3-2)^2\/2 = 1$；
+  ③ 记住这个对照：均值相同（都是 2）但"先抽 $1/4$ 或 $3/4$ 再成功"比"每包固定 $1/2$"方差更大——这就是组间方差。]
+]
 == 5.11 易错点清单（考场逐条核对）
 
 + *把 $E[X|Y]$ 当成数。*它是随机变量；只有当 $Y = y$ 给定后才是数。答案里出现 $Y$ 是对的，出现 $y$ 就是没代值。

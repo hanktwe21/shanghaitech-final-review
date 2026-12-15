@@ -1,6 +1,6 @@
 // ==========================================================
 //  SI140A 概率论与数理统计 · 期末复习资料（主文件）
-//  编译：typst compile main.typ ../SI140A_Probability_and_Statistics_Final_Review.pdf
+//  编译：typst compile --root .. main.typ ../概率论与数理统计_期末复习资料.pdf
 // ==========================================================
 #import "template.typ": *
 #show: style
@@ -41,8 +41,8 @@
 #v(1.3cm)
 #align(center)[
   #text(size: 9pt, fill: gray)[
-    编写依据：Lecture L1–L8、Homework 1–10、2023 Spring 期末真题、Blitzstein & Hwang《Introduction to Probability》\ 
-    整理日期：2026 年 12 月
+    编写依据：Lecture L1–L8、Homework 1–12、2023 Spring 期末真题、Blitzstein & Hwang《Introduction to Probability》\ 
+    整理日期：2026 年 12 月（12 月 15 日按作业 11、12 更新）
   ]
 ]
 

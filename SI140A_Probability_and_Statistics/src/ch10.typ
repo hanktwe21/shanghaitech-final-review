@@ -108,6 +108,13 @@ $E[N_i] = n p_i$，$"Var"(N_i) = n p_i (1-p_i)$，$"Cov"(N_i,N_j) = -n p_i p_j$�
   [Jensen], [$E[g(X)] >= g(E[X])$（$g$ 为凸函数时）], [比较期望大小],
 )
 
+#kw[熵]：$H(X) = sum_j p_j log_2 (1\/p_j) <= log_2 n$（均匀取等）；固定 $p_1 = p$、其余 $m$ 个等分时
+$H_max = -p log_2 p - (1-p)log_2(1-p) + (1-p)log_2 m$。
+
+#kw[蒙特卡洛]：$hat(H) = (1\/n) sum h(X_i)$ 无偏，$"Var"(hat(H)) = "Var"(h(X))\/n$（误差 $prop 1\/sqrt(n)$）。
+接受-拒绝：$C >= sup_x f(x)\/g(x)$，接受率 $1\/C$，平均尝试次数 $C$，接受的样本 $tilde f$。
+重要性采样：$hat(H) = (1\/n) sum h(Y_i) f(Y_i)\/g(Y_i)$，$Y_i tilde g$；要求 $g(y) > 0$ 在所有 $h(y)f(y) != 0$ 的 $y$ 上成立。
+
 #kw[三个极限定理的区别]：大数定律说 $macron(X)_n -> mu$（*一个数*）；CLT 说
 $sqrt(n)(macron(X)_n - mu)\/sigma -> N(0,1)$（*一个分布*）；两者不互相蕴含。
 
@@ -155,4 +162,4 @@ $sqrt(n)(macron(X)_n - mu)\/sigma -> N(0,1)$（*一个分布*）；两者不互�
 #phrase([Therefore, the required probability is ...], [收尾])
 #phrase([Note that the support of the density is ...], [定积分限前的铺垫])
 
-#text(size: 8.5pt, fill: gray)[来源：Lecture L1–L8、Homework 1–10、2023 Spring 期末真题、Blitzstein & Hwang 附录]
+#text(size: 8.5pt, fill: gray)[来源：Lecture L1–L8、Homework 1–12、2023 Spring 期末真题、Blitzstein & Hwang 附录]
