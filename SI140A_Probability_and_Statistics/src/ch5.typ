@@ -716,4 +716,4 @@ Hence $X | A tilde "Expo"(2lambda)$.
   [蒙特卡洛积分], [Monte Carlo integration], [用样本均值代替积分/期望，误差 $prop 1\/sqrt(n)$],
 )
 
-#text(size: 8.5pt, fill: gray)[来源：Lecture 7（Monte Carlo Methods，p1–p104）、Homework 9 Problem 2–4、2023 Spring 期末 Q8、Q9]
+#text(size: 8.5pt, fill: gray)[来源：Lecture 7（Monte Carlo Methods，p1–p104）、Homework 9 Problem 2–4、Homework 11 P2–P5、Homework 12 P1–P2、2023 Spring 期末 Q8、Q9]

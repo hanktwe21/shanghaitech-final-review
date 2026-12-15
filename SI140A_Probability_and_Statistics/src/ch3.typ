@@ -980,4 +980,4 @@ MGF 分解 ⇒ 联合分布分解 ⇒ 独立。
   [混合分布], [mixture distribution], [先选一个子总体，再从子总体抽样],
 )
 
-#text(size: 8.5pt, fill: gray)[来源：Lecture 6（L6-2026Fall-handwriting.pdf，107 页）；Homework 10 P1–P6；2023 期末 Q2–Q4。]
+#text(size: 8.5pt, fill: gray)[来源：Lecture 6（L6-2026Fall-handwriting.pdf，107 页）；Homework 10 P1–P6、Homework 11 P1；2023 期末 Q2–Q4。]
